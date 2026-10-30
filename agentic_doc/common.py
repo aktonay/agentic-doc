@@ -19,6 +19,8 @@ import httpx
 from pydantic import BaseModel, Field, create_model
 
 
+import utils.transport
+import utils.session
 class ChunkType(str, Enum):
     table = "table"
     figure = "figure"
